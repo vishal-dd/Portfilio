@@ -1,6 +1,8 @@
 // src/components/Hero.jsx
 import React from "react";
 import { Box, Typography, Avatar, Button, Stack } from "@mui/material";
+import resume from '../assets/vishal_sable_fr.pdf';
+
 
 import profilePic from "../assets/my pic.jpeg"; // keep this in src/assets
 
@@ -34,6 +36,8 @@ export default function Hero() {
         Full-Stack MERN Developer — React | Node.js | MongoDB
       </Typography>
 
+
+      
       <Stack direction="row" spacing={2} justifyContent="center">
         <Button variant="contained" size="large" href="#projects">
           View Projects
@@ -41,9 +45,10 @@ export default function Hero() {
         <Button
           variant="outlined"
           size="large"
-          href="/mnt/data/vishal_sable_fr.pdf"
           target="_blank"
           rel="noreferrer"
+          href={resume}
+          download="vishal_sable_fr.pdf"
         >
           Download Resume
         </Button>
